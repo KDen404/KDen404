@@ -24,7 +24,7 @@ Frameworks:
 
 ## current open source projects:
 
-### DLLSoundWwise -  An Audiokinetc Wwise Soundengine Abstraction Layer for use in Vektoria-Engine (Bachelor thesis) - C++:
+### DLLSoundWwise -  A component-based Audiokinetc Wwise Soundengine Abstraction Layer for use in Vektoria-Engine (Bachelor thesis) - C++:
 #### Metadata:
 Published: Q4 2026
 Published at: https://www.hs-kempten.de/fakultaet-informatik/zentrale-einrichtungen/computerspiel-zentrum-games/vektoria
