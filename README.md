@@ -40,7 +40,7 @@ I defined Objects with the purpose in making the interaction with the Engine mor
 I Defined Soundemitters and Soundlisteners aswell which are Gameobject like objects which are the parts of the Engine actually relying on (public) parts of the Vektoria Engine.
 
 #### Goal of the project:
-I decided to write a Sound Engine Integration because of the amount of problems many students had when it was their turn to integrate soundeffects and interactive music into games developed using Vektoria-Engine.\
+I decided to write a Sound Engine Integration because of the amount of problems many students encountered when it was their turn to integrate soundeffects and interactive music into games developed using Vektoria-Engine.\
 My goal was creating the module with useability in mind, therefore it is necessary to give students as much freedom as possible while also making the use as easy as possible.\
 To ensure the freedom i designed the Plugin so it doesn't rely on proprietary interfaces of Vektoria-Engine.\
 Therefore it is possible to give the students the ability to recompile the plugin using newer Versions of the WwiseSDK they decided to use in their games.\
