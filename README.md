@@ -56,3 +56,8 @@ Current development was moved to closed source a few months ago.\
 The Engine heads into a much more modular way of handling things than planned and due to the modular design the repository will remain privately managed.\
 I redesigned the entire Engine Architecture after it was moved to closed source.\
 I will most likely abstract DLLSoundWwise in Order to use it in the redesigned Engine.
+
+### [namePlaceholder]
+A security and vulnerability management related Mobile app, which will be published as a saas service (sorry but job market is pretty mean to me, i need to pay my bills)
+Release: TBD (maybe mid/end of 2027)
+
